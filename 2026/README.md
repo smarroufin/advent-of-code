@@ -3,6 +3,6 @@
 ### Usage
 
 ```bash
-bun main.ts [example.txt]
+bun main.ts [input.txt]
 ```
 
